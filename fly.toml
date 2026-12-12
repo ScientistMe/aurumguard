@@ -1,0 +1,41 @@
+# fly.toml — AurumGuard deploy config
+# Docs: https://fly.io/docs/reference/configuration/
+
+app = "aurumguard"          # cambia con il nome che scegli su fly.io
+primary_region = "cdg"      # Parigi — datacenter più vicino all'Italia
+
+[build]
+
+[env]
+  ENVIRONMENT  = "production"
+  # DATABASE_URL viene iniettata automaticamente da "fly postgres attach"
+  # CORS_ORIGINS viene settata via: fly secrets set CORS_ORIGINS='[...]'
+
+[[services]]
+  internal_port = 8080
+  protocol      = "tcp"
+
+  [[services.ports]]
+    port        = 80
+    handlers    = ["http"]
+    force_https = true
+
+  [[services.ports]]
+    port     = 443
+    handlers = ["tls", "http"]
+
+  [services.concurrency]
+    type       = "connections"
+    hard_limit = 25
+    soft_limit = 20
+
+  [[services.http_checks]]
+    interval     = "30s"
+    timeout      = "10s"
+    grace_period = "60s"
+    method       = "GET"
+    path         = "/health"
+
+[vm]
+  size   = "shared-cpu-1x"   # $1.94/mese
+  memory = "256mb"

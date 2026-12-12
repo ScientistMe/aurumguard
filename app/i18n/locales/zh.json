@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "未找到",
+    "unauthorized": "未授权",
+    "forbidden": "访问被禁止",
+    "tier_gate": "此功能需要{tier}套餐或更高级别",
+    "exchange_key_limit": "已达到您套餐的交易所密钥限制（最多{limit}个）",
+    "invalid_credentials": "邮箱或密码无效",
+    "email_taken": "该邮箱已被注册",
+    "referral_not_found": "推荐码未找到",
+    "key_not_found": "交易所密钥未找到",
+    "goal_not_found": "目标未找到",
+    "order_not_found": "订单未找到或已过期",
+    "order_not_approved": "风险引擎未批准该订单",
+    "confirmation_required": "confirmed必须为true才能提交"
+  },
+  "risk": {
+    "approved": "风险检查通过",
+    "qty_invalid": "无效数量",
+    "side_invalid": "无效方向",
+    "data_stale": "市场数据已过期",
+    "spread_high": "点差过高（{spread:.2f}%）",
+    "edge_low": "预期边际（{edge:.2f}%）≤ 手续费+滑点（{cost:.2f}%）"
+  },
+  "suggestions": {
+    "disclaimer": "建议为量化指标，非投资建议。您对所有交易决策负全责。"
+  }
+}

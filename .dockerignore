@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Dev artifacts
+*.db
+logs/
+.env
+.env.*
+graphify-out/
+
+# Git
+.git/
+.gitignore

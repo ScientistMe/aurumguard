@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "Не найдено",
+    "unauthorized": "Не авторизован",
+    "forbidden": "Доступ запрещён",
+    "tier_gate": "Эта функция требует план {tier} или выше",
+    "exchange_key_limit": "Лимит ключей биржи достигнут для вашего плана ({limit} макс)",
+    "invalid_credentials": "Неверный email или пароль",
+    "email_taken": "Email уже зарегистрирован",
+    "referral_not_found": "Реферальный код не найден",
+    "key_not_found": "Ключ биржи не найден",
+    "goal_not_found": "Цель не найдена",
+    "order_not_found": "Ордер не найден или истёк",
+    "order_not_approved": "Ордер не одобрен движком риска",
+    "confirmation_required": "confirmed должен быть true для отправки"
+  },
+  "risk": {
+    "approved": "Проверки риска пройдены",
+    "qty_invalid": "Недопустимое количество",
+    "side_invalid": "Недопустимое направление",
+    "data_stale": "Данные рынка устарели",
+    "spread_high": "Спред слишком высокий ({spread:.2f}%)",
+    "edge_low": "Ожидаемый edge ({edge:.2f}%) <= комиссии+slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "Рекомендации — количественные индикаторы, не инвестиционный совет. Вы несёте полную ответственность за свои торговые решения."
+  }
+}

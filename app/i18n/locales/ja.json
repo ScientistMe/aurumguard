@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "見つかりません",
+    "unauthorized": "認証されていません",
+    "forbidden": "アクセスが禁止されています",
+    "tier_gate": "この機能には{tier}プラン以上が必要です",
+    "exchange_key_limit": "プランの取引所キー上限に達しました（最大{limit}）",
+    "invalid_credentials": "メールアドレスまたはパスワードが無効です",
+    "email_taken": "このメールアドレスはすでに登録されています",
+    "referral_not_found": "紹介コードが見つかりません",
+    "key_not_found": "取引所キーが見つかりません",
+    "goal_not_found": "目標が見つかりません",
+    "order_not_found": "注文が見つからないか期限切れです",
+    "order_not_approved": "リスクエンジンによって注文が承認されませんでした",
+    "confirmation_required": "提出にはconfirmedをtrueにしてください"
+  },
+  "risk": {
+    "approved": "リスクチェック通過",
+    "qty_invalid": "無効な数量",
+    "side_invalid": "無効な売買区分",
+    "data_stale": "市場データが古い",
+    "spread_high": "スプレッドが高すぎます（{spread:.2f}%）",
+    "edge_low": "期待エッジ（{edge:.2f}%）≤ 手数料+スリッページ（{cost:.2f}%）"
+  },
+  "suggestions": {
+    "disclaimer": "提案は定量的指標であり、投資アドバイスではありません。取引の決定はすべてお客様の責任です。"
+  }
+}

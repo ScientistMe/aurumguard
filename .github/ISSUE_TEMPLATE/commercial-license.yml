@@ -1,0 +1,41 @@
+name: 💼 Commercial license request
+description: Use AurumGuard in a closed-source product or SaaS without the AGPL-3.0 obligations
+title: "[Commercial license] <company name>"
+labels: ["commercial-license"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest! Fill in what you're comfortable sharing publicly.
+        If you'd rather discuss details privately, just give your company name and ask for a private channel.
+  - type: input
+    id: company
+    attributes:
+      label: Company / organization
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Company size
+      options: ["1-10", "11-50", "51-250", "250+"]
+    validations:
+      required: true
+  - type: dropdown
+    id: usage
+    attributes:
+      label: Intended use
+      multiple: true
+      options:
+        - Hosted SaaS for our customers
+        - Embedded in a proprietary product
+        - Internal tool
+        - White-label / rebrand
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell us more
+      description: Expected number of users, timeline, support needs…

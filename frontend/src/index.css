@@ -1,0 +1,242 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Fonts ─────────────────────────────────────────────────────── */
+@layer base {
+  * { box-sizing: border-box; }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #020617;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: #020617; }
+  ::-webkit-scrollbar-thumb { background: rgba(245,158,11,0.3); border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(245,158,11,0.6); }
+}
+
+/* ── Glass card ─────────────────────────────────────────────────── */
+@layer components {
+  .glass {
+    background: rgba(10, 22, 40, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  }
+  .glass:hover {
+    border-color: rgba(245, 158, 11, 0.3);
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.07), 0 8px 40px rgba(0,0,0,0.5);
+    transform: translateY(-1px);
+  }
+
+  .glass-static {
+    background: rgba(10, 22, 40, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-semibold text-sm
+           bg-gold-500 text-space-950 transition-all duration-200
+           hover:bg-gold-400 hover:shadow-lg active:scale-95;
+    box-shadow: 0 0 20px rgba(245,158,11,0.25);
+  }
+  .btn-gold:hover {
+    box-shadow: 0 0 30px rgba(245,158,11,0.5);
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium text-sm
+           text-slate-400 border border-white/10
+           transition-all duration-200 hover:text-gold-400 hover:border-gold-500/40
+           active:scale-95;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium text-sm
+           text-cyber-red border border-cyber-red/30
+           transition-all duration-200 hover:bg-cyber-red/10 active:scale-95;
+  }
+
+  .label-xs {
+    @apply text-xs font-semibold uppercase tracking-widest text-slate-500;
+  }
+
+  .value-mono {
+    @apply font-mono font-semibold text-gold-400;
+  }
+
+  .badge-tier-free {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full
+           bg-slate-700/60 text-slate-400 border border-slate-600/50;
+  }
+  .badge-tier-pro {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full
+           bg-cyber-cyan/10 text-cyber-cyan border border-cyber-cyan/30;
+  }
+  .badge-tier-premium {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full
+           bg-cyber-purple/10 text-cyber-purple border border-cyber-purple/30;
+  }
+
+  .status-dot-green {
+    @apply inline-block w-2 h-2 rounded-full bg-cyber-green;
+    box-shadow: 0 0 6px rgba(16,185,129,0.8);
+    animation: pulseGreen 2s ease-in-out infinite;
+  }
+  .status-dot-gold {
+    @apply inline-block w-2 h-2 rounded-full bg-gold-400;
+    box-shadow: 0 0 6px rgba(245,158,11,0.8);
+    animation: pulseGold 2s ease-in-out infinite;
+  }
+  .status-dot-red {
+    @apply inline-block w-2 h-2 rounded-full bg-cyber-red;
+  }
+
+  .input-dark {
+    @apply w-full bg-space-800/80 border border-white/10 rounded-lg px-4 py-3
+           text-slate-200 placeholder-slate-600
+           focus:outline-none focus:border-gold-500/60 focus:ring-1 focus:ring-gold-500/30
+           transition-all duration-200;
+    font-family: inherit;
+  }
+
+  .risk-approved {
+    @apply text-xs font-semibold px-2.5 py-1 rounded-full
+           bg-cyber-green/10 text-cyber-green border border-cyber-green/25;
+  }
+  .risk-rejected {
+    @apply text-xs font-semibold px-2.5 py-1 rounded-full
+           bg-cyber-red/10 text-cyber-red border border-cyber-red/25;
+  }
+  .risk-pending {
+    @apply text-xs font-semibold px-2.5 py-1 rounded-full
+           bg-gold-500/10 text-gold-400 border border-gold-500/25;
+  }
+}
+
+/* ── Keyframes ──────────────────────────────────────────────────── */
+@keyframes pulseGreen {
+  0%, 100% { box-shadow: 0 0 4px rgba(16,185,129,0.6); }
+  50%       { box-shadow: 0 0 12px rgba(16,185,129,1); }
+}
+@keyframes pulseGold {
+  0%, 100% { box-shadow: 0 0 4px rgba(245,158,11,0.6); }
+  50%       { box-shadow: 0 0 14px rgba(245,158,11,1); }
+}
+
+/* ── Number ticker ──────────────────────────────────────────────── */
+.ticker-in {
+  animation: tickIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes tickIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Page fade in ───────────────────────────────────────────────── */
+.page-enter {
+  animation: pageEnter 0.35s ease forwards;
+}
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Score bar ──────────────────────────────────────────────────── */
+.score-bar-fill {
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Gold divider ───────────────────────────────────────────────── */
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(245,158,11,0.5), transparent);
+}
+
+/* ── Ring progress ──────────────────────────────────────────────── */
+.ring-progress {
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Driver.js Tour — AurumGuard theme ──────────────────────────── */
+.ag-tour-popover.driver-popover {
+  background: #0f172a;
+  border: 1px solid rgba(245,158,11,0.25);
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.8), 0 0 0 1px rgba(245,158,11,0.1);
+  color: #e2e8f0;
+  max-width: 340px;
+}
+.ag-tour-popover .driver-popover-title {
+  color: #f59e0b;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.ag-tour-popover .driver-popover-description {
+  color: #94a3b8;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.ag-tour-popover .driver-popover-progress-text {
+  color: #475569;
+  font-size: 0.72rem;
+}
+.ag-tour-popover .driver-popover-footer {
+  margin-top: 16px;
+  gap: 8px;
+}
+.ag-tour-popover .driver-popover-next-btn,
+.ag-tour-popover .driver-popover-done-btn {
+  background: #d4af37;
+  color: #020617;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ag-tour-popover .driver-popover-next-btn:hover,
+.ag-tour-popover .driver-popover-done-btn:hover {
+  background: #f59e0b;
+}
+.ag-tour-popover .driver-popover-prev-btn {
+  background: transparent;
+  color: #64748b;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  font-size: 0.78rem;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+.ag-tour-popover .driver-popover-prev-btn:hover {
+  color: #e2e8f0;
+  border-color: rgba(255,255,255,0.25);
+}
+.ag-tour-popover .driver-popover-close-btn {
+  color: #475569;
+  font-size: 1.1rem;
+}
+.ag-tour-popover .driver-popover-close-btn:hover {
+  color: #94a3b8;
+}
+.driver-overlay {
+  background: rgba(2,6,23,0.75) !important;
+  backdrop-filter: blur(2px);
+}

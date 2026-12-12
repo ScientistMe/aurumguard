@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "Introuvable",
+    "unauthorized": "Non autorisé",
+    "forbidden": "Accès interdit",
+    "tier_gate": "Cette fonctionnalité nécessite le plan {tier} ou supérieur",
+    "exchange_key_limit": "Limite de clés exchange atteinte pour votre plan ({limit} max)",
+    "invalid_credentials": "Email ou mot de passe invalide",
+    "email_taken": "Email déjà enregistré",
+    "referral_not_found": "Code de parrainage introuvable",
+    "key_not_found": "Clé exchange introuvable",
+    "goal_not_found": "Objectif introuvable",
+    "order_not_found": "Ordre introuvable ou expiré",
+    "order_not_approved": "Ordre non approuvé par le moteur de risque",
+    "confirmation_required": "confirmed doit être true pour soumettre"
+  },
+  "risk": {
+    "approved": "Vérifications de risque réussies",
+    "qty_invalid": "Quantité invalide",
+    "side_invalid": "Direction invalide",
+    "data_stale": "Données de marché obsolètes",
+    "spread_high": "Spread trop élevé ({spread:.2f}%)",
+    "edge_low": "Edge attendu ({edge:.2f}%) <= frais+slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "Les suggestions sont des indicateurs quantitatifs uniquement — pas de conseil en investissement. Vous êtes seul responsable de vos décisions de trading."
+  }
+}

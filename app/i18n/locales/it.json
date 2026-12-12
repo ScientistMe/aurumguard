@@ -1,0 +1,33 @@
+{
+  "errors": {
+    "not_found": "Non trovato",
+    "unauthorized": "Non autorizzato",
+    "forbidden": "Accesso negato",
+    "tier_gate": "Questa funzione richiede il piano {tier} o superiore",
+    "exchange_key_limit": "Limite chiavi exchange raggiunto per il tuo piano ({limit} max)",
+    "invalid_credentials": "Email o password non validi",
+    "email_taken": "Email già registrata",
+    "referral_not_found": "Codice referral non trovato",
+    "key_not_found": "Chiave exchange non trovata",
+    "goal_not_found": "Obiettivo non trovato",
+    "order_not_found": "Ordine non trovato o scaduto",
+    "order_not_approved": "Ordine non approvato dal motore di rischio",
+    "confirmation_required": "confirmed deve essere true per inviare",
+    "agent_policy_not_found": "Policy agente non trovata",
+    "agent_policy_limit": "Massimo {limit} policy agente consentite",
+    "llm_key_not_found": "Chiave LLM non trovata",
+    "llm_not_configured": "Nessuna chiave LLM configurata. Aggiungila nelle Impostazioni.",
+    "llm_provider_error": "Errore provider LLM: {detail}"
+  },
+  "risk": {
+    "approved": "Controlli di rischio superati",
+    "qty_invalid": "Quantità non valida",
+    "side_invalid": "Side non valido",
+    "data_stale": "Dati di mercato non aggiornati",
+    "spread_high": "Spread troppo alto ({spread:.2f}%)",
+    "edge_low": "Edge atteso ({edge:.2f}%) <= fee+slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "I suggerimenti sono indicatori quantitativi — non consulenza finanziaria. Sei il solo responsabile delle tue decisioni di trading."
+  }
+}

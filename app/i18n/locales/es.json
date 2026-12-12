@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "No encontrado",
+    "unauthorized": "No autorizado",
+    "forbidden": "Acceso prohibido",
+    "tier_gate": "Esta función requiere el plan {tier} o superior",
+    "exchange_key_limit": "Límite de claves de exchange alcanzado para su plan ({limit} máx)",
+    "invalid_credentials": "Email o contraseña inválidos",
+    "email_taken": "Email ya registrado",
+    "referral_not_found": "Código de referido no encontrado",
+    "key_not_found": "Clave de exchange no encontrada",
+    "goal_not_found": "Objetivo no encontrado",
+    "order_not_found": "Orden no encontrada o expirada",
+    "order_not_approved": "Orden no aprobada por el motor de riesgo",
+    "confirmation_required": "confirmed debe ser true para enviar"
+  },
+  "risk": {
+    "approved": "Verificaciones de riesgo superadas",
+    "qty_invalid": "Cantidad inválida",
+    "side_invalid": "Dirección inválida",
+    "data_stale": "Datos de mercado desactualizados",
+    "spread_high": "Spread demasiado alto ({spread:.2f}%)",
+    "edge_low": "Edge esperado ({edge:.2f}%) <= comisiones+slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "Las sugerencias son indicadores cuantitativos únicamente — no son asesoramiento de inversión. Usted es el único responsable de sus decisiones de trading."
+  }
+}

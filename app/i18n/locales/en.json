@@ -1,0 +1,33 @@
+{
+  "errors": {
+    "not_found": "Not found",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Access forbidden",
+    "tier_gate": "This feature requires the {tier} plan or higher",
+    "exchange_key_limit": "Exchange key limit reached for your plan ({limit} max)",
+    "invalid_credentials": "Invalid email or password",
+    "email_taken": "Email already registered",
+    "referral_not_found": "Referral code not found",
+    "key_not_found": "Exchange key not found",
+    "goal_not_found": "Goal not found",
+    "order_not_found": "Order not found or expired",
+    "order_not_approved": "Order was not approved by risk engine",
+    "confirmation_required": "confirmed must be true to submit",
+    "agent_policy_not_found": "Agent policy not found",
+    "agent_policy_limit": "Maximum {limit} agent policies allowed",
+    "llm_key_not_found": "LLM key not found",
+    "llm_not_configured": "No LLM key configured. Add your API key in Settings.",
+    "llm_provider_error": "LLM provider error: {detail}"
+  },
+  "risk": {
+    "approved": "Risk checks passed",
+    "qty_invalid": "Invalid quantity",
+    "side_invalid": "Invalid side",
+    "data_stale": "Market data is stale",
+    "spread_high": "Spread too high ({spread:.2f}%)",
+    "edge_low": "Expected edge ({edge:.2f}%) <= fee+slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "Suggestions are quantitative indicators only — not investment advice. You are solely responsible for any trading decisions."
+  }
+}

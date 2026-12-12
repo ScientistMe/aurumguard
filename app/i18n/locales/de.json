@@ -1,0 +1,28 @@
+{
+  "errors": {
+    "not_found": "Nicht gefunden",
+    "unauthorized": "Nicht autorisiert",
+    "forbidden": "Zugriff verweigert",
+    "tier_gate": "Diese Funktion erfordert den {tier}-Plan oder höher",
+    "exchange_key_limit": "Exchange-Schlüssel-Limit für Ihren Plan erreicht ({limit} max)",
+    "invalid_credentials": "Ungültige E-Mail oder Passwort",
+    "email_taken": "E-Mail bereits registriert",
+    "referral_not_found": "Empfehlungscode nicht gefunden",
+    "key_not_found": "Exchange-Schlüssel nicht gefunden",
+    "goal_not_found": "Ziel nicht gefunden",
+    "order_not_found": "Auftrag nicht gefunden oder abgelaufen",
+    "order_not_approved": "Auftrag vom Risiko-Engine nicht genehmigt",
+    "confirmation_required": "confirmed muss true sein zum Senden"
+  },
+  "risk": {
+    "approved": "Risikoprüfungen bestanden",
+    "qty_invalid": "Ungültige Menge",
+    "side_invalid": "Ungültige Richtung",
+    "data_stale": "Marktdaten veraltet",
+    "spread_high": "Spread zu hoch ({spread:.2f}%)",
+    "edge_low": "Erwarteter Edge ({edge:.2f}%) <= Gebühren+Slippage ({cost:.2f}%)"
+  },
+  "suggestions": {
+    "disclaimer": "Vorschläge sind quantitative Indikatoren — keine Anlageberatung. Sie tragen die alleinige Verantwortung für Ihre Handelsentscheidungen."
+  }
+}
